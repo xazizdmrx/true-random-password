@@ -1,0 +1,5 @@
+# Derleme çıktıları (exe, GitHub Releases üzerinden dağıtılır)
+*.exe
+*.o
+*.obj
+*.res
